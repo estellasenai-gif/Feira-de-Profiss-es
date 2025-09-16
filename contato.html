@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato - Feira de Profissões</title>
+  <style>
+    body {font-family: Arial, sans-serif; background:#f3f6f1; margin:0; padding:20px;}
+    .container {max-width:600px; margin:0 auto; background:#e3fdeb; padding:20px; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.1);}
+    h1 {text-align:center; margin-bottom:20px;}
+    label {display:block; margin-top:10px; font-weight:bold;}
+    input, textarea {width:100%; padding:8px; margin-top:5px; border:1px solid #ccc; border-radius:4px;}
+    textarea {resize: vertical; min-height:100px;}
+    button {margin-top:15px; padding:10px 15px; background:#1e8721; color:#fff; border:none; border-radius:4px; cursor:pointer;}
+    button:hover {background:#45a350;}
+    .back-btn {display:block; margin:20px auto 0; text-align:center;}
+    .back-btn a {text-decoration:none;}
+    .back-btn button {background:#296831; color:#fff; padding:10px 20px; border:none; border-radius:6px; cursor:pointer;}
+    .back-btn button:hover {background:#45a350;}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Entre em Contato</h1>
+    <form>
+      <label for="nome">Nome:</label>
+      <input type="text" id="nome" name="nome" required>
+
+      <label for="email">E-mail:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="mensagem">Mensagem:</label>
+      <textarea id="mensagem" name="mensagem" required></textarea>
+
+      <button type="submit">Enviar</button>
+    </form>
+
+    <!-- Botão para voltar ao site principal -->
+    <div class="back-btn">
+      <a href="feira.html">
+        <button type="button">⬅ Voltar ao Início</button>
+      </a>
+    </div>
+  </div>
+</body>
+</html>

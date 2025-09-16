@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inscrição - Feira de Profissões 2025</title>
+  <!--style-->
+  <style>
+    body {font-family: Arial, sans-serif; background:#f3f6f1; margin:0; padding:20px;}
+    .container {max-width:800px; margin:0 auto; background:#e3fdeb; padding:20px; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.1);}
+    h1, h2 {text-align:center;}
+    p {margin-bottom:20px;}
+    fieldset {border:2px solid #1e8721; border-radius:6px; padding:15px; margin-bottom:20px;}
+    legend {font-weight:bold; padding:0 10px;}
+    label {display:block; margin-top:10px; font-weight:bold;}
+    input, select, textarea {width:100%; padding:8px; margin-top:5px; border:1px solid #ccc; border-radius:4px;}
+    textarea {resize: vertical; min-height:80px;}
+    .row {display:flex; gap:10px; flex-wrap:wrap; margin-top:10px;}
+    .row label {font-weight:normal;}
+    button {margin-top:15px; padding:10px 15px; background:#1e8721; color:#fff; border:none; border-radius:4px; cursor:pointer;}
+    button:hover {background:#45a350;}
+    table {width:100%; border-collapse: collapse; margin-top:20px;}
+    th, td {border:1px solid #999; padding:10px; text-align:center;}
+    th {background-color:#1e8721; color:#fff;}
+    a {color:#1e8721; text-decoration:none;}
+    a:hover {text-decoration:underline;}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Título e Introdução -->
+    <h1>Inscrição para Feira de Profissões 2025</h1>
+    <p>Os alunos podem se inscrever para participar de palestras e workshops, interagindo com profissionais de diversas áreas e conhecendo melhor o mercado de trabalho.</p>
+
+    <!-- Navegação interna -->
+    <p><a href="#mensagem">Ir para campo de Mensagem</a> | <a href="#tabela">Ver exemplos de profissões</a></p>
+
+    <!-- Formulário de inscrição -->
+    <form method="post" action="#" enctype="multipart/form-data">
+      <!-- Dados Pessoais -->
+      <fieldset>
+        <legend>Dados Pessoais</legend>
+
+        <label for="nome">Nome Completo *</label>
+        <input type="text" id="nome" name="nome" required minlength="3" maxlength="100">
+
+        <label for="email">E-mail *</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="telefone">Telefone *</label>
+        <input type="text" id="telefone" name="telefone" pattern="\(\d{2}\)\d{5}-\d{4}" title="Formato esperado: (XX)XXXXX-XXXX" required>
+
+        <label for="cpf">CPF *</label>
+        <input type="text" id="cpf" name="cpf" pattern="\d{3}\.\d{3}\.\d{3}-\d{2}" title="Formato esperado: XXX.XXX.XXX-XX" required>
+
+        <label for="cep">CEP *</label>
+        <input type="text" id="cep" name="cep" pattern="\d{5}-\d{3}" title="Formato esperado: XXXXX-XXX" required>
+      </fieldset>
+
+      <!-- Mensagem -->
+      <fieldset>
+        <legend>Mensagem</legend>
+
+        <label for="mensagem">Mensagem *</label>
+        <textarea id="mensagem" name="mensagem" required minlength="10"></textarea>
+      </fieldset>
+
+      <!-- Preferências -->
+      <fieldset>
+        <legend>Preferências</legend>
+
+        <label for="area">Área de Interesse *</label>
+        <select id="area" name="area" required>
+          <option value="">— selecione —</option>
+          <option>Tecnologia</option>
+          <option>Saúde</option>
+          <option>Humanas</option>
+        </select>
+
+        <label>Turno Preferido *</label>
+        <div class="row">
+          <label><input type="radio" name="turno" value="manhã" required> Manhã</label>
+          <label><input type="radio" name="turno" value="tarde"> Tarde</label>
+          <label><input type="radio" name="turno" value="noite"> Noite</label>
+        </div>
+
+        <label>Interesses</label>
+        <div class="row">
+          <label><input type="checkbox" name="interesses" value="palestras"> Palestras</label>
+          <label><input type="checkbox" name="interesses" value="workshops"> Workshops</label>
+          <label><input type="checkbox" name="interesses" value="networking"> Networking</label>
+        </div>
+
+        <label for="arquivo">Enviar arquivo (PDF)</label>
+        <input type="file" id="arquivo" name="arquivo" accept=".pdf">
+      </fieldset>
+
+      <!-- Botões -->
+      <button type="submit">Enviar Inscrição</button>
+      <button type="reset">Limpar</button>
+    </form>
+
+    <!-- Tabela de exemplos de profissões -->
+    <h2 id="tabela">Exemplos de Profissões e Palestras</h2>
+    <table>
+      <tr>
+        <th>Profissão</th>
+        <th>Palestra / Workshop</th>
+      </tr>
+      <tr>
+        <td>Engenheiro de Software</td>
+        <td>O Futuro da Tecnologia</td>
+      </tr>
+      <tr>
+        <td>Médico</td>
+        <td>Carreiras na Saúde</td>
+      </tr>
+      <tr>
+        <td>Designer Gráfico</td>
+        <td>Introdução ao Design</td>
+      </tr>
+      <tr>
+        <td>Advogado</td>
+        <td>Ética e Direito</td>
+      </tr>
+      <tr>
+        <td>Psicólogo</td>
+        <td>Impacto da Psicologia na Sociedade</td>
+      </tr>
+    </table>
+
+    <!-- Link de volta ao início -->
+    <p style="text-align:center; margin-top:20px;">
+      <a href="feira.html"><button type="button">⬅ Voltar ao Site da Feira</button></a>
+    </p>
+
+  </div>
+</body>
+</html>
